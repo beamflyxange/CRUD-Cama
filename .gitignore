@@ -1,0 +1,34 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Database
+db.sqlite3
+
+# Django migrations (optional: keep initial migrations if you want)
+app/migrations/*.pyc
+app/migrations/__pycache__/
+
+# Static files build folder (if you collectstatic)
+staticfiles/
+
+# Media files (if you have user uploads)
+media/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.idea/
+*.swp
